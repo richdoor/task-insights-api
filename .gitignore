@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+
+# Database
+*.db
+
+# Environment
+.env
+
+# macOS
+.DS_Store
